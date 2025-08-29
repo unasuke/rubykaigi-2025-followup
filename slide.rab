@@ -1,0 +1,32 @@
+= タイトル
+
+# : subtitle
+#    サブタイトル
+: author
+   unasuke
+# : institution
+#    所属
+# : content-source
+#    イベント名
+# : date
+#    2025-08-28
+# : allotted-time
+#    5m
+# : start-time
+#    2025-08-28T14:01:18+09:00
+# : end-time
+#    2025-08-28T14:06:18+09:00
+# : theme
+#    default
+
+= 最初のスライド
+
+  * 項目1
+  * 項目2
+  * 項目3
+
+= 二番目のスライド
+
+  # image
+  # src = https://raw.github.com/rabbit-shocker/rabbit/master/sample/lavie.png
+  # relative_height = 100
